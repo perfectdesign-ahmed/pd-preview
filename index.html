@@ -3,13 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- نسخة تجريبية: مش عايزين جوجل يفهرسها -->
+<meta name="robots" content="noindex,nofollow">
 
 <!-- Open Graph / Twitter -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Perfect Design">
 <meta property="og:locale" content="ar_EG">
 <meta property="og:title" content="Perfect Design | أحمد أنور — تصميم داخلي ومعماري وتشطيبات">
-<meta property="og:description" content="تصميم داخلي ومعماري وواجهات وتشطيبات: 38 مشروعاً بين سكني وواجهات وبلان فرش وشوب درونج وإداري. م. أحمد أنور — Perfect Design.">
+<meta property="og:description" content="تصميم داخلي ومعماري وواجهات وتشطيبات: 38 مشروعاً بين سكني وواجهات وبلان فرش وشوب دروينج وإداري. م. أحمد أنور — Perfect Design.">
 <meta property="og:url" content="https://perfectdesign-ahmed.github.io/pd-preview/">
 <meta property="og:image" content="https://perfectdesign-ahmed.github.io/pd-preview/images/og-card.jpg?v=2">
 <meta property="og:image:secure_url" content="https://perfectdesign-ahmed.github.io/pd-preview/images/og-card.jpg?v=2">
@@ -19,7 +21,7 @@
 <meta property="og:image:alt" content="Perfect Design — م. أحمد أنور">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Perfect Design | أحمد أنور — تصميم داخلي ومعماري وتشطيبات">
-<meta name="twitter:description" content="تصميم داخلي ومعماري وواجهات وتشطيبات: 38 مشروعاً بين سكني وواجهات وبلان فرش وشوب درونج وإداري. م. أحمد أنور — Perfect Design.">
+<meta name="twitter:description" content="تصميم داخلي ومعماري وواجهات وتشطيبات: 38 مشروعاً بين سكني وواجهات وبلان فرش وشوب دروينج وإداري. م. أحمد أنور — Perfect Design.">
 <meta name="twitter:image" content="https://perfectdesign-ahmed.github.io/pd-preview/images/og-card.jpg?v=2">
 <meta name="twitter:image:alt" content="Perfect Design — م. أحمد أنور">
 <link rel="image_src" href="https://perfectdesign-ahmed.github.io/pd-preview/images/og-card.jpg?v=2">
@@ -34,7 +36,7 @@
 <title>Perfect Design | أحمد أنور — تصميم داخلي ومعماري وتشطيبات</title>
 
 
-<meta name="description" content="تصميم داخلي ومعماري وواجهات وتشطيبات: 38 مشروعاً بين سكني وواجهات وبلان فرش وشوب درونج وإداري. م. أحمد أنور — Perfect Design.">
+<meta name="description" content="تصميم داخلي ومعماري وواجهات وتشطيبات: 38 مشروعاً بين سكني وواجهات وبلان فرش وشوب دروينج وإداري. م. أحمد أنور — Perfect Design.">
 
 <!-- Supabase -->
 <link rel="preconnect" href="https://vliimjhqsabwilpvvukz.supabase.co" crossorigin>
@@ -499,7 +501,7 @@ section {
 
 .index-card p {
     color: var(--muted);
-    font-size: 11px;
+    font-size: 12.5px;
 }
 
 /* PROJECTS */
@@ -511,7 +513,7 @@ section {
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(3,1fr);
-    gap: 22px;
+    gap: 26px;
 }
 
 .project-card {
@@ -604,7 +606,37 @@ section {
 
     border-radius: 20px;
 
-    font-size: 10px;
+    font-size: 11px;
+}
+
+.project-kind {
+    position: absolute;
+
+    bottom: 14px;
+    right: 14px;
+
+    z-index: 3;
+
+    padding: 4px 10px;
+
+    border: 1px solid rgba(212,175,55,.45);
+
+    background: rgba(212,175,55,.14);
+
+    color: var(--gold-light);
+
+    border-radius: 20px;
+
+    font-size: 11px;
+
+    backdrop-filter: blur(8px);
+}
+
+.about-render-note {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-top: 14px;
 }
 
 .photo-count {
@@ -1733,7 +1765,8 @@ textarea.form-control {
 }
 
 
-.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links{display:flex;gap:18px;align-items:center}
+@media(max-width:1240px){.nav-links{gap:12px}.nav-links a{font-size:.84rem}}
 .nav-links a{color:var(--muted);text-decoration:none;font-size:.95rem;transition:var(--transition);position:relative;padding:6px 0}
 .nav-links a:hover{color:var(--gold)}
 .nav-links a::after{content:"";position:absolute;inset:auto 0 0 0;height:1px;background:var(--gold);transform:scaleX(0);transition:var(--transition)}
@@ -2492,12 +2525,12 @@ html, body { overflow-x: hidden; }
     z-index: 0;
 
     font-weight: 900;
-    font-size: clamp(150px, 22vw, 360px);
+    font-size: clamp(110px, 15vw, 230px);
     line-height: .78;
     letter-spacing: -.03em;
 
     color: #f0e0a0;
-    opacity: .12;
+    opacity: .055;
 
     pointer-events: none;
     user-select: none;
@@ -2527,7 +2560,8 @@ html, body { overflow-x: hidden; }
 @media (max-width: 560px) {
 
     .hero-watermark {
-        font-size: clamp(150px, 46vw, 220px);
+        font-size: clamp(96px, 32vw, 150px);
+        opacity: .045;
     }
 
     .hero-owner {
@@ -2537,7 +2571,7 @@ html, body { overflow-x: hidden; }
 }
 
 </style>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0" integrity="sha384-xPlYsSCG/gQjLwknZeAPdZpraBh7KIZ+GVbdBo3yzz8sCINvO7Kj215CUGYANena" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
 <link rel="preload" as="font" type="font/woff2" href="fonts/tajawal-900-arabic.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="fonts/tajawal-400-arabic.woff2" crossorigin>
 <script type="application/ld+json">
@@ -2546,7 +2580,7 @@ html, body { overflow-x: hidden; }
   "@type": "ProfessionalService",
   "name": "Perfect Design — م. أحمد أنور",
   "alternateName": "Perfect Design",
-  "description": "تصميم داخلي ومعماري وواجهات وتشطيبات: سكني، واجهات ومداخل، بلان فرش، تسويق عقاري، شوب درونج، دريسنج، مطابخ وإداري.",
+  "description": "تصميم داخلي ومعماري وواجهات وتشطيبات: سكني، واجهات ومداخل، بلان فرش، تسويق عقاري، شوب دروينج، دريسنج، مطابخ وإداري.",
   "url": "https://perfectdesign-ahmed.github.io/pd-preview/",
   "image": "https://perfectdesign-ahmed.github.io/pd-preview/images/og-card.jpg?v=2",
   "telephone": "+201063672164",
@@ -2621,10 +2655,14 @@ html, body { overflow-x: hidden; }
 
         <nav class="nav-links" id="primary-navigation">
             <a href="#residential">سكني</a>
-            <a href="#land-plot">أراضي</a>
-            <a href="#kitchens">مطابخ</a>
+            <a href="#facades">واجهات</a>
+            <a href="#furniture-plans">بلان فرش</a>
+            <a href="#real-estate">تسويق عقاري</a>
+            <a href="#shop-drawing">شوب دروينج</a>
             <a href="#dressing">دريسنج</a>
+            <a href="#kitchens">مطابخ</a>
             <a href="#administrative">إداري</a>
+            <a href="#land-plot">أراضي</a>
             <a href="#reviews">آراء العملاء</a>
             <a href="#contact">تواصل</a>
         </nav>
@@ -2637,13 +2675,6 @@ html, body { overflow-x: hidden; }
             >
                 ☎ اتصال
             </a>
-
-            <button
-                class="btn btn-gold"
-                onclick="openLogin()"
-            >
-                ✦ تعديل
-            </button>
 
             <button
                 type="button"
@@ -2715,7 +2746,7 @@ html, body { overflow-x: hidden; }
                     rel="noopener"
                     class="btn"
                 >
-                    تواصل واتساب
+                    اطلب تصميم على واتساب
                 </a>
 
                 <a
@@ -2778,7 +2809,7 @@ html, body { overflow-x: hidden; }
             </a>
             <a href="#shop-drawing" class="index-card">
                 <div class="index-number">05</div>
-                <h3>شوب درونج</h3>
+                <h3>شوب دروينج</h3>
                 <p>Shop Drawing</p>
             </a>
             <a href="#dressing" class="index-card">
@@ -2938,7 +2969,7 @@ html, body { overflow-x: hidden; }
             </div>
 
             <h2 class="section-title">
-                شوب درونج
+                شوب دروينج
             </h2>
 
             <p class="section-subtitle">
@@ -3160,7 +3191,7 @@ html, body { overflow-x: hidden; }
                     <strong>م. أحمد أنور</strong> مصمم داخلي ومعماري، ومؤسس
                     Perfect Design. شغله بيغطي التصميم الداخلي والمعماري،
                     والواجهات والمداخل، وبلان الفرش، والتسويق العقاري،
-                    والشوب درونج، والدريسنج، والمطابخ، والمساحات الإدارية —
+                    والشوب دروينج، والدريسنج، والمطابخ، والمساحات الإدارية —
                     من أول الفكرة لحد التنفيذ.
                 </p>
 
@@ -3171,6 +3202,11 @@ html, body { overflow-x: hidden; }
 
                 <p class="about-scope">
                     نطاق الخدمة: كفر الشيخ والدلتا، ومشاريع في جدة (المملكة العربية السعودية).
+                </p>
+
+                <p class="about-render-note">
+                    اللقطات في السكني والواجهات والدريسنج والمطابخ والإداري رندرات 3D للتصميم،
+                    والبلانات والشوب دروينج رسومات تنفيذية — يعني تصميم، مش لقطات تنفيذ على الأرض.
                 </p>
 
             </div>
@@ -3319,7 +3355,7 @@ html, body { overflow-x: hidden; }
         <div>
             Interior & Architectural Design
             <span class="footer-place">
-                تصميم وتنفيذ في كفر الشيخ والدلتا
+                تصميم وتنفيذ — كفر الشيخ والدلتا، ومشاريع في جدة
             </span>
         </div>
 
@@ -3420,6 +3456,7 @@ html, body { overflow-x: hidden; }
 
             <button
                 class="btn btn-gold"
+                id="loginButton"
                 onclick="login()"
             >
                 دخول
@@ -3481,7 +3518,7 @@ html, body { overflow-x: hidden; }
                 </option>
 
                 <option value="shopdrawing">
-                    شوب درونج
+                    شوب دروينج
                 </option>
 
                 <option value="dressing">دريسنج</option>
@@ -3624,7 +3661,7 @@ html, body { overflow-x: hidden; }
                 <option value="facades">واجهات ومداخل</option>
                 <option value="furniture">بلان فرش</option>
                 <option value="realestate">بلان تسويق عقاري</option>
-                <option value="shopdrawing">شوب درونج</option>
+                <option value="shopdrawing">شوب دروينج</option>
                 <option value="dressing">دريسنج</option>
                 <option value="kitchens">مطابخ</option>
                 <option value="admin">إداري</option>
@@ -3917,9 +3954,11 @@ function pdCreateClient() {
    SETTINGS
 ========================================================= */
 
-/* كلمة مرور الأدمن: غيّرها من هنا */
-const PASSWORD_HASH = "df1dff3288bcf14e4d64f88201baec5e91a1a1c510ad5c29056b165fbc109011";
-async function sha256Hex(s){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s));return Array.from(new Uint8Array(b)).map(x=>x.toString(16).padStart(2,"0")).join("");}
+/*
+   مفيش كلمة مرور مكتوبة في الصفحة.
+   التحقق من كلمة المرور بيتم على سيرفر Supabase
+   من خلال دالة reviews_admin (بترجع unauthorized لو الباسورد غلط).
+*/
 
 /* =========================================================
    مشاريع ثابتة (روابط صور مباشرة)
@@ -4185,7 +4224,7 @@ const STATIC_PROJECTS = [
     {
         "id": "static-9",
         "category": "shopdrawing",
-        "title": "شوب درونج - تفاصيل حوائط",
+        "title": "شوب دروينج - تفاصيل حوائط",
         "description": "رسومات تنفيذية بالمقاسات والخامات (دهانات وخشب وورق حائط) لحوائط الغرف.",
         "images": [
             "https://i.postimg.cc/GmhgJVw4/lqtt-shasht-2026-09-25-113539.png",
@@ -4310,7 +4349,7 @@ const STATIC_PROJECTS = [
     {
         "id": "static-17",
         "category": "shopdrawing",
-        "title": "شوب درونج - واجهات حوائط",
+        "title": "شوب دروينج - واجهات حوائط",
         "description": "رسومات تنفيذية بالمقاسات لحوائط التلفزيون والمطبخ المفتوح والستائر.",
         "images": [
             "https://i.postimg.cc/BQCwFszp/lqtt-shasht-2026-09-13-141953.png",
@@ -4489,47 +4528,56 @@ const categories = {
 
     residential: {
         title: "سكني",
-        badge: "RESIDENTIAL"
+        badge: "RESIDENTIAL",
+        kind: "رندر 3D"
     },
 
     facades: {
         title: "واجهات ومداخل",
-        badge: "FACADES"
+        badge: "FACADES",
+        kind: "رندر 3D"
     },
 
     furniture: {
         title: "بلان فرش",
-        badge: "FURNITURE PLAN"
+        badge: "FURNITURE PLAN",
+        kind: "بلان"
     },
 
     realestate: {
         title: "بلان تسويق عقاري",
-        badge: "REAL ESTATE"
+        badge: "REAL ESTATE",
+        kind: "بلان"
     },
 
     shopdrawing: {
-        title: "شوب درونج",
-        badge: "SHOP DRAWING"
+        title: "شوب دروينج",
+        badge: "SHOP DRAWING",
+        kind: "رسم تنفيذي"
     },
 
     dressing: {
         title: "دريسنج",
-        badge: "DRESSING"
+        badge: "DRESSING",
+        kind: "رندر 3D"
     },
 
     kitchens: {
         title: "مطابخ",
-        badge: "KITCHENS"
+        badge: "KITCHENS",
+        kind: "رندر 3D"
     },
 
     admin: {
         title: "إداري",
-        badge: "ADMINISTRATIVE"
+        badge: "ADMINISTRATIVE",
+        kind: "رندر 3D"
     },
 
     landplot: {
         title: "تصميم معماري لقطعة أرض",
-        badge: "LAND PLOT"
+        badge: "LAND PLOT",
+        kind: "سكتش"
     }
 
 };
@@ -4866,22 +4914,16 @@ function renderProjects() {
 
                     <button
                         class="edit-project"
+                        type="button"
                         title="تعديل المشروع"
-                        onclick="
-                            event.stopPropagation();
-                            openEdit('${project.id}')
-                        "
                     >
                         ✎
                     </button>
 
                     <button
                         class="delete-project"
+                        type="button"
                         title="حذف المشروع"
-                        onclick="
-                            event.stopPropagation();
-                            deleteProject('${project.id}')
-                        "
                     >
                         ×
                     </button>
@@ -4905,6 +4947,10 @@ function renderProjects() {
 
                         <div class="photo-count">
                             📷 ${imageCount} صور
+                        </div>
+
+                        <div class="project-kind">
+                            ${(categories[category] && categories[category].kind) || ""}
                         </div>
 
                     </div>
@@ -4937,6 +4983,31 @@ function renderProjects() {
 
 
                 grid.appendChild(card);
+
+                const editBtn = card.querySelector(".edit-project");
+                const delBtn = card.querySelector(".delete-project");
+
+                if (editBtn) {
+
+                    editBtn.addEventListener("click", function (event) {
+
+                        event.stopPropagation();
+                        openEdit(project.id);
+
+                    });
+
+                }
+
+                if (delBtn) {
+
+                    delBtn.addEventListener("click", function (event) {
+
+                        event.stopPropagation();
+                        deleteProject(project.id);
+
+                    });
+
+                }
 
             }
         );
@@ -5039,56 +5110,102 @@ function openLogin() {
 
 async function login() {
 
-    const password =
-        document
-            .getElementById(
-                "passwordInput"
-            )
-            .value;
+    const input =
+        document.getElementById("passwordInput");
 
     const error =
-        document.getElementById(
-            "loginError"
-        );
+        document.getElementById("loginError");
 
+    const btn =
+        document.getElementById("loginButton");
 
-    if ((await sha256Hex(password)) === PASSWORD_HASH) {
+    const password =
+        input ? input.value : "";
 
-        document.body.classList.add(
-            "admin-mode"
-        );
+    if (!password) {
 
-        document
-            .getElementById("adminBar")
-            .classList.add("active");
+        error.textContent = "اكتب كلمة المرور الأول.";
+        error.style.display = "block";
 
-        closeModal("loginModal");
-
-        window.__adminPw = password;
-
-        document
-            .getElementById("passwordInput")
-            .value = "";
-
-        error.style.display =
-            "none";
-
-        renderProjects();
-
-        loadReviews();
-
-        showToast(
-            "تم تفعيل وضع التعديل"
-        );
+        return;
 
     }
 
-    else {
+    if (!pdCreateClient()) {
 
-        error.style.display =
-            "block";
+        error.textContent = "مش قادر أتصل بالسيرفر دلوقتي. جرّب تاني.";
+        error.style.display = "block";
+
+        return;
 
     }
+
+    if (btn) btn.disabled = true;
+
+    let ok = false;
+
+    let offline = false;
+
+    try {
+
+        const { error: rpcError } =
+            await supabaseClient.rpc(
+                "reviews_admin",
+                {
+                    p_pass: password,
+                    p_action: "list",
+                    p_id: null,
+                    p_visible: null
+                }
+            );
+
+        if (!rpcError) {
+
+            ok = true;
+
+        } else if (!/unauthorized/i.test(String(rpcError.message || ""))) {
+
+            offline = true;
+
+        }
+
+    } catch (e) {
+
+        offline = true;
+
+    }
+
+    if (btn) btn.disabled = false;
+
+    if (!ok) {
+
+        error.textContent = offline
+            ? "مش قادر أتأكد من كلمة المرور دلوقتي. جرّب تاني."
+            : "كلمة المرور غير صحيحة.";
+
+        error.style.display = "block";
+
+        return;
+
+    }
+
+    document.body.classList.add("admin-mode");
+
+    document.getElementById("adminBar").classList.add("active");
+
+    closeModal("loginModal");
+
+    window.__adminPw = password;
+
+    if (input) input.value = "";
+
+    error.style.display = "none";
+
+    renderProjects();
+
+    loadReviews();
+
+    showToast("تم تفعيل وضع التعديل");
 
 }
 
@@ -6738,7 +6855,7 @@ function renderReviewCard(r) {
 
     const hidden = r.visible === false;
 
-    const id = escapeHtml(r.id || "");
+    const id = escapeHtml(String(r.id || ""));
 
     return (
         '<article class="review-card' +
@@ -6768,12 +6885,14 @@ function renderReviewCard(r) {
             "</div>" +
             '<div class="review-admin-actions">' +
                 '<button type="button" class="btn" ' +
-                    'onclick="setReviewVisible(\'' + id + '\',' +
-                    (hidden ? "true" : "false") + ')">' +
+                    'data-review-act="toggle" ' +
+                    'data-review-id="' + id + '" ' +
+                    'data-review-hidden="' + (hidden ? "1" : "0") + '">' +
                     (hidden ? "إظهار" : "إخفاء") +
                 "</button>" +
                 '<button type="button" class="btn" ' +
-                    'onclick="deleteReview(\'' + id + '\')">' +
+                    'data-review-act="delete" ' +
+                    'data-review-id="' + id + '">' +
                     "حذف" +
                 "</button>" +
             "</div>" +
@@ -6801,6 +6920,29 @@ function renderReviews(list) {
     }
 
     grid.innerHTML = list.map(renderReviewCard).join("");
+
+    grid.querySelectorAll("button[data-review-act]").forEach(function (btn) {
+
+        btn.addEventListener("click", function () {
+
+            const id = btn.getAttribute("data-review-id");
+
+            if (btn.getAttribute("data-review-act") === "delete") {
+
+                deleteReview(id);
+
+            } else {
+
+                setReviewVisible(
+                    id,
+                    btn.getAttribute("data-review-hidden") !== "1"
+                );
+
+            }
+
+        });
+
+    });
 
 }
 
@@ -6875,7 +7017,8 @@ async function loadReviews() {
         const { data, error } =
             await supabaseClient
                 .from(REVIEWS_TABLE)
-                .select("id,name,role,rating,body,created_at")
+                .select("id,name,role,rating,body,visible,created_at")
+                .eq("visible", true)
                 .order("created_at", { ascending: false })
                 .limit(30);
 
@@ -6975,7 +7118,7 @@ async function submitReview(event) {
 
     /* spam trap: submitted too fast */
 
-    if (Date.now() - reviewFormShownAt < 4000) {
+    if (Date.now() - reviewFormShownAt < 6000) {
 
         return fail("استنى لحظة وحاول تاني.");
 
@@ -6990,6 +7133,12 @@ async function submitReview(event) {
     if (name.length < 2) return fail("اكتب اسمك أولاً.");
 
     if (body.length < 5) return fail("اكتب رأيك في كام كلمة.");
+
+    if (/https?:\/\/|www\.|<|>|\[url/i.test(name + " " + role + " " + body)) {
+
+        return fail("من غير لينكات أو أكواد في الرأي.");
+
+    }
 
     if (!supabaseClient) {
 
@@ -8114,5 +8263,67 @@ document.querySelectorAll("#primary-navigation a").forEach(function (link) {
 
 
 
+<!-- دخول وضع التعديل: مخفي عن الزوار — 5 ضغطات على علامة PD، أو Ctrl+Shift+E، أو أضف ?edit=1 للرابط -->
+<script>
+(function () {
+
+    function start() {
+
+        var mark = document.querySelector(".brand-mark");
+
+        if (mark) {
+
+            var taps = 0, timer = null;
+
+            mark.addEventListener("click", function () {
+
+                taps++;
+
+                clearTimeout(timer);
+
+                timer = setTimeout(function () { taps = 0; }, 1500);
+
+                if (taps >= 5) {
+
+                    taps = 0;
+
+                    if (typeof openLogin === "function") openLogin();
+
+                }
+
+            });
+
+        }
+
+        if (/[?&#](edit|admin)(=|&|$)/.test(location.href)) {
+
+            if (typeof openLogin === "function") setTimeout(openLogin, 400);
+
+        }
+
+        document.addEventListener("keydown", function (e) {
+
+            if (e.ctrlKey && e.shiftKey && (e.key === "E" || e.key === "e")) {
+
+                if (typeof openLogin === "function") openLogin();
+
+            }
+
+        });
+
+    }
+
+    if (document.readyState === "loading") {
+
+        document.addEventListener("DOMContentLoaded", start);
+
+    } else {
+
+        start();
+
+    }
+
+})();
+</script>
 </body>
 </html>
